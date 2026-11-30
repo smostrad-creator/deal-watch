@@ -866,21 +866,5 @@ null
 "link": "https://travel.ettoday.net/article/3280788.htm",
 "start": "2026-12-01T10:00:00+08:00",
 "sent": false
-},
-{
-"kind": "sale",
-"start": "2026-12-01T00:00:00+08:00",
-"title": "港航周二激賞飛｜香港航空平機票凌晨開搶！首爾來回$651起、福岡$1,062起 包23kg寄艙行李",
-"airline": "香港航空",
-"code": "HX",
-"routes": [],
-"travel": [
-null,
-null
-],
-"done": [
-1,
-2
-]
 }
 ]
