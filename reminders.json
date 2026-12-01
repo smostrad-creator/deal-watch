@@ -853,19 +853,10 @@ null
 null,
 null
 ],
-"done": []
-},
-{
-"title": "12/1開搶！星宇雪梨、東京機票買一送一（活動於12月1日至11日的平日上午10點，在雄獅旅遊官網與APP準時開搶，每天由不同航點輪番…）",
-"link": "https://www.mirrormedia.mg/external/setn_1947165/",
-"start": "2026-12-01T10:00:00+08:00",
-"sent": true
-},
-{
-"title": "星宇雪梨、東京機票買1送1明開搶　指定航點一口價2888元（此次優惠於12月1日至11日的平日上午10點，在雄獅旅遊官網與APP準時開搶，每天由不同航點…）",
-"link": "https://travel.ettoday.net/article/3280788.htm",
-"start": "2026-12-01T10:00:00+08:00",
-"sent": true
+"done": [
+1,
+2
+]
 },
 {
 "kind": "sale",
