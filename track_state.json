@@ -1,16 +1,16 @@
 {
  "_serp": {
   "month": "2026-12",
-  "used": 0
+  "used": 4
  },
  "mw7ryol9": {
-  "lastCheck": "11/30 20:53",
+  "lastCheck": "12/01 09:02",
   "fails": 0,
-  "last": 9143,
+  "last": 9667,
   "lastAirline": "長榮航空",
-  "lastDates": "6/1(二)～6/7(一)",
-  "lastOut": "09:20 - 11:40",
-  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDEoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMDcoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD",
+  "lastDates": "6/9(三)～6/15(二)",
+  "lastOut": "07:40 - 09:55",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDkoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMTUoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD",
   "min": 8928,
   "minAt": "11/24 08:42",
   "minAirline": "長榮航空",
@@ -199,6 +199,10 @@
    [
     "11/30 20:53",
     9143
+   ],
+   [
+    "12/01 09:02",
+    9667
    ]
   ]
  }
