@@ -840,21 +840,5 @@ null
 "6228363916",
 "9231332487"
 ]
-},
-{
-"kind": "sale",
-"start": "2026-12-02T19:18:02.805050+08:00",
-"title": "虎航官網偵測到特價",
-"airline": "台灣虎航",
-"code": "IT",
-"source": "official",
-"routes": [],
-"travel": [
-null,
-null
-],
-"done": [
-1
-]
 }
 ]
