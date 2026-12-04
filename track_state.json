@@ -4,13 +4,13 @@
   "used": 7
  },
  "mw7ryol9": {
-  "lastCheck": "12/03 21:49",
+  "lastCheck": "12/04 09:52",
   "fails": 0,
   "last": 9619,
   "lastAirline": "長榮航空",
-  "lastDates": "6/1(二)～6/7(一)",
+  "lastDates": "6/2(三)～6/8(二)",
   "lastOut": "07:40 - 09:55",
-  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDEoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMDcoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDIoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMDgoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD",
   "min": 8928,
   "minAt": "11/24 08:42",
   "minAirline": "長榮航空",
@@ -222,6 +222,10 @@
    ],
    [
     "12/03 21:49",
+    9619
+   ],
+   [
+    "12/04 09:52",
     9619
    ]
   ]
