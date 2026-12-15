@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "id": "mxohntfq",
+  "created": "2026-12-15 09:18",
+  "origin": "TPE",
+  "dest": "SGN",
+  "originLabel": "台北 TPE",
+  "destLabel": "胡志明市 SGN",
+  "stops": "0",
+  "adults": 1,
+  "outFrom": null,
+  "outTo": null,
+  "retFrom": null,
+  "retTo": null,
+  "airlines": [],
+  "active": true,
+  "kind": "scan",
+  "scan": {
+   "startDate": "2027-06-24",
+   "endDate": "2027-07-04",
+   "days": 7
+  },
+  "notify": {
+   "mode": "drop"
+  },
+  "to": "5896121306",
+  "owner": "ba49f316507f"
+ }
+]

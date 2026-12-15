@@ -3,29 +3,21 @@
   "month": "2026-12",
   "used": 44
  },
- "mxlm0slz": {
-  "lastCheck": "12/15 17:10",
+ "mxohntfq": {
+  "lastCheck": "12/15 17:18",
   "fails": 0,
   "last": 9473,
   "lastAirline": "中華航空",
   "lastDates": "6/24(四)～6/30(三)",
   "lastOut": "13:35 - 16:10",
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMjQoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMzAoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD",
-  "min": 8984,
-  "minAt": "12/13 16:56",
-  "minAirline": "長榮航空",
+  "min": 9473,
+  "minAt": "12/15 17:18",
+  "minAirline": "中華航空",
   "minDates": "6/24(四)～6/30(三)",
   "history": [
    [
-    "12/13 16:56",
-    8984
-   ],
-   [
-    "12/14 10:57",
-    9882
-   ],
-   [
-    "12/15 17:10",
+    "12/15 17:18",
     9473
    ]
   ]
