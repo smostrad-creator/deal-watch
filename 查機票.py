@@ -73,6 +73,38 @@ import time
 import random
 from datetime import date, datetime, timedelta
 
+# ── 用台灣的價格查詢 ──
+# Google Flights 會依「從哪個國家查」給不同的票價；GitHub 的電腦在美國，
+# 不指定的話會拿到美國市場的價格（可能比你在台灣手機上看到的貴）。這裡固定用台灣（gl=TW）。
+GOOGLE_REGION = "TW"
+
+
+def _use_taiwan_market():
+    try:
+        from fast_flights import querying as _q
+    except Exception:
+        return
+    for cls_name in ("Query", "ReturnQuery"):
+        cls = getattr(_q, cls_name, None)
+        if cls is None or getattr(cls, "_tw_patched", False):
+            continue
+        orig_params, orig_url = cls.params, getattr(cls, "url", None)
+
+        def params(self, _orig=orig_params):
+            p = dict(_orig(self))
+            p["gl"] = GOOGLE_REGION
+            return p
+        cls.params = params
+        if orig_url:
+            def url(self, _orig=orig_url):
+                u = _orig(self)
+                return u if "gl=" in u else u + "&gl=" + GOOGLE_REGION
+            cls.url = url
+        cls._tw_patched = True
+
+
+_use_taiwan_market()
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
