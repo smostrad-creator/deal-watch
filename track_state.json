@@ -1,16 +1,16 @@
 {
  "_serp": {
   "month": "2026-12",
-  "used": 43
+  "used": 44
  },
  "mxlm0slz": {
-  "lastCheck": "12/14 10:57",
+  "lastCheck": "12/15 17:10",
   "fails": 0,
-  "last": 9882,
-  "lastAirline": "越南航空",
-  "lastDates": "7/4(日)～7/10(六)",
-  "lastOut": "07:45 - 10:20",
-  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMDQoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDctMTAoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD",
+  "last": 9473,
+  "lastAirline": "中華航空",
+  "lastDates": "6/24(四)～6/30(三)",
+  "lastOut": "13:35 - 16:10",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMjQoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMzAoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD",
   "min": 8984,
   "minAt": "12/13 16:56",
   "minAirline": "長榮航空",
@@ -23,6 +23,10 @@
    [
     "12/14 10:57",
     9882
+   ],
+   [
+    "12/15 17:10",
+    9473
    ]
   ]
  }
