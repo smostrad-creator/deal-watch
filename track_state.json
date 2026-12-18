@@ -1,15 +1,15 @@
 {
  "_serp": {
   "month": "2026-12",
-  "used": 65
+  "used": 70
  },
  "mxohtl64": {
-  "lastCheck": "12/18 11:17",
+  "lastCheck": "12/19 01:07",
   "fails": 0,
   "last": 8991,
   "lastAirline": "長榮航空",
   "lastDates": "6/24(四)～6/30(三)",
-  "lastOut": "09:20 - 11:40",
+  "lastOut": "07:40 - 09:55",
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMjQoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMzAoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD&gl=TW",
   "min": 8991,
   "minAt": "12/17 04:36",
@@ -38,6 +38,10 @@
    ],
    [
     "12/18 11:17",
+    8991
+   ],
+   [
+    "12/19 01:07",
     8991
    ]
   ]
