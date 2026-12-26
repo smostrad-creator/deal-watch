@@ -841,36 +841,5 @@ null
 "6228363916",
 "9231332487"
 ]
-},
-{
-"kind": "sale",
-"start": "2026-12-26T23:11:37.966388+08:00",
-"title": "虎航官網偵測到特價",
-"airline": "台灣虎航",
-"code": "IT",
-"source": "official",
-"routes": [
-{
-"from": "KHH",
-"to": "NGO",
-"fromName": "高雄",
-"toName": "日本（名古屋）",
-"price": 3299
-},
-{
-"from": "RMQ",
-"to": "OKA",
-"fromName": "台中",
-"toName": "日本（沖繩）",
-"price": 1799
-}
-],
-"travel": [
-null,
-null
-],
-"done": [
-1
-]
 }
 ]
