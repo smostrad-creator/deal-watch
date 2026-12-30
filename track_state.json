@@ -4,15 +4,15 @@
   "used": 100
  },
  "mxohtl64": {
-  "lastCheck": "12/30 12:14",
-  "fails": 4,
-  "last": 9760,
+  "lastCheck": "12/31 02:53",
+  "fails": 0,
+  "last": 8983,
   "lastAirline": "長榮航空",
-  "lastDates": "6/25(五)～7/1(四)",
+  "lastDates": "6/24(四)～6/30(三)",
   "lastOut": "09:20 - 11:40",
-  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMjUoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDctMDEoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD&gl=TW",
-  "min": 8991,
-  "minAt": "12/17 04:36",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMjQoAGoFEgNUUEVyBRIDU0dOGhwSCjIwMjctMDYtMzAoAGoFEgNTR05yBRIDVFBFQgEBSAGYAQE=&hl=zh-TW&curr=TWD&gl=TW",
+  "min": 8983,
+  "minAt": "12/31 02:53",
   "minAirline": "長榮航空",
   "minDates": "6/24(四)～6/30(三)",
   "history": [
@@ -75,6 +75,10 @@
    [
     "12/28 11:56",
     9760
+   ],
+   [
+    "12/31 02:53",
+    8983
    ]
   ]
  }
