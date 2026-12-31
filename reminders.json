@@ -1,29 +1,5 @@
 [
 {
-"kind": "sale",
-"start": "2026-12-31T10:00:00+08:00",
-"title": "萬呎高空迎2027 華航首推跨年主題航班 今天上午10時限時開賣",
-"airline": "中華航空",
-"code": "CI",
-"routes": [
-{
-"from": "TPE",
-"to": "BKK",
-"fromName": "台北",
-"toName": "曼谷",
-"price": null
-}
-],
-"travel": [
-null,
-null
-],
-"done": [
-1,
-2
-]
-},
-{
 "kind": "tigerbase",
 "routes": {
 "ISG-TPE": {
