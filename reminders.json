@@ -811,29 +811,5 @@
 "6228363916",
 "9231332487"
 ]
-},
-{
-"kind": "sale",
-"start": "2027-01-01T02:06:19.479625+08:00",
-"title": "虎航官網偵測到特價",
-"airline": "台灣虎航",
-"code": "IT",
-"source": "official",
-"routes": [
-{
-"from": "KHH",
-"to": "KMQ",
-"fromName": "高雄",
-"toName": "日本（小松）",
-"price": 3299
-}
-],
-"travel": [
-null,
-null
-],
-"done": [
-1
-]
 }
 ]
